@@ -1,2 +1,6 @@
 data/
 checkpoints/**
+train/
+
+__pycache__/
+*.pyc
